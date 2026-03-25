@@ -1,0 +1,14 @@
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/bin/Debug/net10.0/OopPrinciples
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/bin/Debug/net10.0/OopPrinciples.deps.json
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/bin/Debug/net10.0/OopPrinciples.runtimeconfig.json
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/bin/Debug/net10.0/OopPrinciples.dll
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/bin/Debug/net10.0/OopPrinciples.pdb
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.AssemblyInfoInputs.cache
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.AssemblyInfo.cs
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.csproj.CoreCompileInputs.cache
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.dll
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/refint/OopPrinciples.dll
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.pdb
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/OopPrinciples.genruntimeconfig.cache
+/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/Debug/net10.0/ref/OopPrinciples.dll
