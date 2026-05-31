@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/OopPrinciples.csproj",
+      "projectUniqueName": "/Users/telmoespinoza/Documents/CSharpProjects/OopPrinciples/OopPrinciples/OopPrinciples.csproj",
       "projectName": "OopPrinciples",
-      "projectPath": "/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/OopPrinciples.csproj",
+      "projectPath": "/Users/telmoespinoza/Documents/CSharpProjects/OopPrinciples/OopPrinciples/OopPrinciples.csproj",
       "packagesPath": "/Users/telmoespinoza/.nuget/packages/",
-      "outputPath": "/Users/telmoespinoza/Documents/C Sharp Projects/OopPrinciples/OopPrinciples/obj/",
+      "outputPath": "/Users/telmoespinoza/Documents/CSharpProjects/OopPrinciples/OopPrinciples/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/telmoespinoza/.nuget/NuGet/NuGet.Config"

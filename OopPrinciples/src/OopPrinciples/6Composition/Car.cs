@@ -3,10 +3,10 @@ namespace OopPrinciples.Composition
     public class Car
     {
 
-        private Engine engine = new Engine();
-        private Wheels wheels = new Wheels();
-        private Seats seats = new Seats();
-        private Chassis chassis = new Chassis();
+        private readonly Engine engine = new();
+        private readonly Wheels wheels = new();
+        private readonly Seats seats = new();
+        private readonly Chassis chassis = new();
         public void StartCar()
         {
             engine.Start();

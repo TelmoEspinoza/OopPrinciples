@@ -3,6 +3,7 @@
 // Encapsulation is the principle of hiding the internal details of an object and only exposing a public interface.
 // In this example, the BankAccount class has a public field for the balance, which can be accessed and modified directly from outside the class. 
 // This violates the principle of encapsulation, as it
+using OopPrinciples._5Coupling;
 /*
 using OopPrinciples.Encapsulation;
 BankAccount account = new BankAccount(100);
@@ -91,14 +92,14 @@ foreach (var vehicle in vehicles)
 // Now, we can easily switch to a different notification service (e.g., SendSMS) without modifying 
 // the Order class, as long as the new service implements the INotificationService interface. 
 // This promotes flexibility and maintainability in our code. 
-/*
-using OopPrinciples._5Coupling;
+
+
 
 var Order = new Order(345, "Laptop", 2, 1000m, new SendEmail());
 Order.PlaceOrder();
 var Order2 = new Order(346, "Smartphone", 1, 500m, new SendMsm());
 Order2.PlaceOrder(); 
-*/
+
 
 // Composition is the principle of building complex objects by combining simpler objects.
 // In this example, the Car class is composed of several components: Engine, Wheels, Seats
